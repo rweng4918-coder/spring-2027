@@ -1,0 +1,230 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>紙上迎春 · 2027</title>
+<script async src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 45% 35%,#fffaf0,#f4ebda 75%,#e9dcc6);color:#8e2419;font-family:Songti TC,Songti SC,PMingLiU,serif}body:after{content:'';position:fixed;inset:0;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.15' d='M0 0H180V180H0z'/%3E%3C/svg%3E");pointer-events:none;mix-blend-mode:multiply}
+main{height:100svh;min-height:480px;display:grid;grid-template-rows:auto 1fr auto;text-align:center;padding:clamp(24px,5vh,60px) 12px;position:relative}
+button{border:none;background:none;color:inherit;cursor:pointer;font:inherit;touch-action:manipulation}#paper{width:100%;min-height:0;position:relative;display:grid;place-items:center}#art{position:absolute;width:100%;height:100%;overflow:visible;filter:drop-shadow(2px 7px 4px #61250d42) drop-shadow(0 2px 1px #63270f40);transition:translate .45s}#paper:hover #art{translate:0 -4px}#seal{display:inline-block;vertical-align:middle;letter-spacing:0;border:1px solid;padding:2px;color:#b03222;writing-mode:vertical-rl;margin:0 12px}#halo{stroke:#b89350;opacity:.47;fill:none}#spark{fill:#c18a38}
+
+footer{height:clamp(145px,22vh,190px);padding-top:10px}
+#options{display:flex;justify-content:center;gap:clamp(10px,4vw,36px);margin-top:14px}
+#options button{display:grid;place-items:center;gap:8px;min-width:70px;letter-spacing:.14em;font-size:15px;transition:transform .28s}
+#options button:hover,#options button:focus-visible{transform:translateY(-5px)}
+#options button:disabled{opacity:.4}
+#options button.picked{opacity:1;transform:translateY(-5px)}
+.swatch{width:50px;height:50px;background:linear-gradient(135deg,var(--a),var(--b) 49%,var(--c) 50%,var(--b));box-shadow:2px 4px 5px #603a2126;transform:rotate(-7deg);outline:1px solid #ffe5af88;outline-offset:-4px}
+#options svg{filter:drop-shadow(1px 3px 2px #71371726);width:54px;height:54px}
+.strip{background:var(--ink);color:#fff3cc;writing-mode:vertical-rl;padding:10px 7px;font-size:19px;letter-spacing:6px;text-indent:6px;outline:1px solid #ffe9bcaa;outline-offset:-4px;box-shadow:2px 4px 5px #603a2126}
+#ask{letter-spacing:.14em;font-size:17px}
+#ask small{color:#946732;letter-spacing:.12em;margin-right:14px}
+#options .action{padding:10px 16px;border:1px solid var(--ink);color:var(--ink);margin-top:9px}
+#options .save{background:var(--ink);color:#fffaea}
+#paper{overflow:hidden}#paper:hover #art{translate:0}#art{inset:0}
+h1{color:var(--ink)}main{min-height:560px;padding-block:clamp(24px,4vh,50px)}
+#ask:has(#wishPreview){font-size:min(5vw,17px);line-height:26px;white-space:nowrap}#wishPreview{display:inline-block;width:10.5em;text-align:center}
+
+:root{--brush:"Xingkai TC","行楷-繁","行楷－繁","STXingkai","BiauKai","Kaiti TC","DFKai-SB","Songti TC",serif;--gold:#ae7e3e}
+body{background:radial-gradient(ellipse at 50% 43%,#fffdf4 5%,#faf3e4 60%,#ebdcc0 100%);color:#68291f}
+main{--edge:clamp(10px,1.55vmin,22px);padding-block:clamp(26px,4.2svh,52px);overflow:hidden}
+main:before{content:"";position:absolute;inset:var(--edge);border:1px solid #af844994;outline:1px solid #b28b4c42;outline-offset:4px;pointer-events:none}
+.corner{position:absolute;width:clamp(38px,8vmin,92px);height:auto;color:var(--gold);pointer-events:none;top:var(--edge);left:var(--edge)}
+.right{left:auto;right:var(--edge);transform:scaleX(-1)}
+.bottom{top:auto;bottom:var(--edge);transform:scaleY(-1)}
+.bottom.right{transform:scale(-1)}
+header{display:flex;align-items:center;justify-content:center;font:500 14px/1 Georgia,"Songti TC",serif;letter-spacing:.28em;color:#865c29;gap:12px}
+header:before,header:after{content:"";width:clamp(28px,6vw,92px);height:1px;background:linear-gradient(90deg,transparent,#b48a4f)}
+header:after{transform:rotate(180deg)}
+#seal{display:inline-grid;place-items:center;line-height:1;font:14px/1 var(--brush);writing-mode:vertical-rl;background:#ac3021;color:#fff5db;padding:3px 2px;margin:0 1px;border:none;border-radius:3px;outline:1px solid #ac3021;outline-offset:1px;transform:rotate(4deg)}
+.headline{display:flex;align-items:center;justify-content:center;gap:clamp(6px,1.6vw,28px);margin:clamp(6px,1.3svh,16px) 0 clamp(3px,.8svh,12px)}
+h1{margin:0;font-family:var(--brush);font-size:clamp(37px,min(13vw,8.8svh),94px);font-weight:700;line-height:1.18;letter-spacing:.11em;text-indent:.11em;white-space:nowrap;color:#972617;text-shadow:0 1px 0 #ffedbc,0 3px 8px #83200e13}
+.cloud{width:clamp(38px,11vw,132px);color:#b48643;flex-shrink:1}
+.cloud:last-child{transform:scaleX(-1)}
+#halo{opacity:.63;stroke:#bb9559}
+#art{filter:drop-shadow(1px 2px 1px #59240738) drop-shadow(3px 8px 6px #65251129)}
+footer{height:clamp(152px,21.5svh,208px);padding-top:clamp(8px,1.4svh,20px)}
+#ask{display:flex;align-items:center;justify-content:center;color:#603323;letter-spacing:.16em;line-height:26px;font-weight:500}
+#ask small{font:italic 15px Georgia,serif;letter-spacing:.08em;padding-right:15px;border-right:1px solid #b88c4c88}
+#ask:before,#ask:after{content:"";width:5px;height:5px;transform:rotate(45deg);background:#be9354;margin:0 clamp(8px,1.7vw,24px)}
+#options{margin-top:clamp(14px,2.2svh,28px);gap:clamp(15px,5vw,74px)}
+#options button{color:#652d1e;gap:10px;position:relative;transition:transform .3s,color .3s}
+#options button:not(.action):after{content:"";position:absolute;bottom:-8px;width:4px;height:4px;background:var(--gold);transform:rotate(45deg) scale(0);transition:transform .22s}
+#options button:is(:hover,:focus-visible,.picked):after{transform:rotate(45deg) scale(1)}
+#options button:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
+.swatch{transform:rotate(-6deg);box-shadow:0 1px 1px #3a130629,2px 4px 0 -1px #f6e3c3,3px 5px 0 -1px #c39454,3px 7px 8px #74361832;outline-color:#ffebbb99}
+#options svg{outline:1px solid #ac803f99;outline-offset:3px;border-radius:50%}
+.strip{font:23px/1.15 var(--brush);padding:10px 8px;box-shadow:0 3px 0 #ac783f,1px 6px 8px #63411626}
+#options .action{border-radius:2px;letter-spacing:.16em;padding:12px 18px}
+#options .save{outline:1px solid #ffeac189;outline-offset:-4px;box-shadow:1px 4px 8px #70241021}
+#ask:not(:has(small)){font:clamp(23px,6vw,32px)/1.2 var(--brush);color:#922719;letter-spacing:.08em}
+@media(max-width:400px){#ask:before,#ask:after{display:none}#options{gap:14px}.corner{width:32px}}
+@media(max-height:650px){footer{height:138px}#options{margin-top:12px}.headline{margin:4px 0}header{font-size:12px}.strip{font-size:19px}}
+</style>
+<main class="relative isolate overflow-hidden text-center select-none">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="ornaments">
+<g id="gilt" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+<path d="M2 23H78C61 23 65 7 77 10C83 -3 103 3 101 15C100 25 84 26 85 17C86 11 94 11 94 16M105 15C117 9 123 23 110 24H98Q91 24 86 29H53M38 29H46M74 34H97Q101 29 108 29H122"/>
+<path d="M42 18H61M63 13H54M74 16Q78 14 81 19"/>
+<path fill="currentColor" stroke="none" d="M124 7L126 13L132 15L126 17L124 23L122 17L116 15L122 13Z"/></g>
+<g id="edge" stroke="currentColor" fill="none" stroke-width="1.2"><path d="M0 69V23H23V0H69M0 17H17V0M6 6H11V11H6ZM30 0V11H42V5H36V17H17V36H5V42H11V30H0M0 54H6V68M54 0V6H68"/><path d="M29 23L35 29L29 35L23 29Z" fill="currentColor"/></g>
+</defs></svg><svg aria-hidden="true" class="corner " viewBox="0 0 72 72"><use href="#edge"/></svg><svg aria-hidden="true" class="corner right" viewBox="0 0 72 72"><use href="#edge"/></svg><svg aria-hidden="true" class="corner bottom" viewBox="0 0 72 72"><use href="#edge"/></svg><svg aria-hidden="true" class="corner bottom right" viewBox="0 0 72 72"><use href="#edge"/></svg><header class="flex items-center justify-center gap-2">2027 <span id="seal">丁未</span> 羊年</header>
+<section style="display:grid;grid-template-rows:auto 1fr;min-height:0"><div class="headline"><svg class="cloud" aria-hidden="true" viewBox="0 0 132 40"><use href="#gilt"/></svg><h1 aria-live="polite">一紙迎春</h1><svg class="cloud" aria-hidden="true" viewBox="0 0 132 40"><use href="#gilt"/></svg></div>
+<div id="paper" role="img" aria-label="羊年剪紙"><svg xmlns="http://www.w3.org/2000/svg" id="art" viewBox="-335 -335 670 670">
+<defs>
+<linearGradient id="red" x2=".7" y2="1"><stop stop-color="#ef462c"/><stop offset=".6" stop-color="#cc2419"/><stop offset="1" stop-color="#9f130e"/></linearGradient>
+<g id="flower"><path id="petal" d="M0 -4Q-22 -19 -9 -29Q0 -35 9 -29Q22 -19 0 -4"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="5"/></g>
+<path id="coin" fill-rule="evenodd" d="M0 -31A31 31 0 1 1 -.01 -31ZM-11 -11H11V11H-11Z"/>
+<path id="cloud" d="M-35 12Q-40 -7 -22 -9C-19 -37 18 -35 20 -12C43 -16 43 19 22 19H-16Q-8 26 15 25Q-20 35 -35 12M-22 5C-13 -10 -7 6 4 1C21 -5 3 -25 -6 -10C6 -16 8 -3 -2 -5Q-22 -13 -22 5" fill-rule="evenodd"/>
+<g id="cut">
+<use id="big" href="#flower" transform="translate(85 -177) rotate(20)"/>
+<use id="small" href="#flower" transform="translate(34 -227) scale(.48)"/>
+<path d="M7 -151Q45 -154 54 -190Q23 -183 7 -151M8 -165Q8 -209 49 -205Q21 -194 8 -165M57 -217Q101 -249 150 -193Q98 -221 57 -217M110 -200Q153 -196 155 -161Q140 -184 110 -200M101 -134Q140 -157 119 -180Q157 -154 101 -134"/>
+<path d="M8 -253Q100 -255 173 -184" fill="none" stroke="black" stroke-width="5"/>
+<path d="M5 -141C36 -115 75 -166 50 -169C31 -171 32 -141 49 -157C30 -129 10 -166 41 -177C84 -191 72 -109 5 -126Z" transform="translate(4 5) scale(.89)"/>
+<circle cx="132" cy="-192" r="5"/><circle cx="66" cy="-207" r="4"/>
+</g>
+<g id="half">
+<path d="M0 -113C44 -116 45 -89 55 -94C124 -125 141 -26 99 -7L76 2Q86 44 36 40Q30 92 0 100Z"/>
+</g>
+<g id="ram">
+<path d="M-3 -62Q20 -64 37 -46L35 -27Q57 -41 80 -25Q57 -3 35 -8Q30 44 10 60Q0 68 -10 60Q-30 44 -35 -8Q-57 -3 -80 -25Q-57 -41 -35 -27L-37 -46Q-20 -64 -3 -62"/>
+<g id="side"><path d="M12 -56C43 -133 132 -79 102 -23C82 14 36 -13 56 -42C70 -62 91 -42 76 -32C77 -44 63 -41 65 -29C70 -8 105 -29 87 -58Q66 -87 34 -39Z"/>
+<path fill="black" d="M10 -7Q18 -19 28 -15Q23 -3 10 -7M6 36Q21 29 14 40L0 49V44ZM33 -44L46 -69L40 -72ZM48 -64L58 -88L52 -89ZM65 -68L76 -90L69 -93ZM80 -63L94 -76L90 -81ZM90 -51L110 -57L107 -63ZM94 -37L109 -36L110 -42Z"/></g>
+<use href="#side" transform="scale(-1 1)"/><use href="#flower" fill="black" transform="translate(0 -33) scale(.43)"/><path d="M0 44V59" stroke="black" stroke-width="3"/>
+</g>
+<mask id="lace" x="-310" y="-310" width="620" height="620" maskUnits="userSpaceOnUse"><circle r="269" fill="white"/><g id="rim" fill="white"/><g id="holes" fill="black"/><circle r="119" fill="black"/><g fill="white"><use href="#ram" transform="scale(1.14)"/><path d="M-91 -54L-120 -64M91 -54L120 -64M0 69V126" stroke="white" stroke-width="10"/><use href="#flower" transform="translate(0 99) scale(.67)"/></g></mask>
+<g id="sheet" mask="url(#lace)"><rect x="-305" y="-305" width="610" height="610" fill="url(#red)"/></g>
+</defs>
+<g id="halo"><circle r="310"/><circle r="316" stroke-dasharray="1 9"/></g><g id="panels"></g><g id="spark"></g></svg></div></section>
+<footer><div id="ask" aria-live="polite"></div><div id="options" class="flex items-center justify-center"></div></footer></main>
+<script>
+const $=s=>document.querySelector(s),add=(id,str)=>$(id).insertAdjacentHTML('beforeend',str)
+for(let i=0;i<32;i++)add('#rim','<g transform="rotate('+i*11.25+')"><circle cy="-263" r="30"/></g>')
+for(let i=0;i<32;i++)add('#holes','<g transform="rotate('+i*11.25+')"><path d="M0 -286Q-25 -266 0 -265Q25 -266 0 -286"/></g>')
+for(let i=0;i<8;i++){
+add('#holes','<use href="#cut" transform="rotate('+Math.ceil(i/2)*90+') scale('+(i%2?-1:1)+' 1)"/>')
+add('#panels','<g><clipPath id="c'+i+'"><path transform="rotate('+45*i+')" d="M-0.35 1V-320H321Z"/></clipPath><g clip-path="url(#c'+i+')"><use href="#sheet"/><use href="#sheet" opacity="0" style="filter:brightness(.3)"/></g></g>')
+}
+const parts=[...$('#panels').children],poses=[[-51,130,1.73],[-125,125,1.41],[-133,0,1],[0,0,1]]
+let stage=0,busy=false
+function draw(k,t){
+let [x,y,z]=poses[k].map((v,i)=>v+(poses[Math.min(3,k+1)][i]-v)*t)
+$('#panels').setAttribute('transform','scale('+z+') translate('+x+' '+y+')')
+let n=2**k,c=-Math.cos(t*Math.PI),a=(n*45-90)*Math.PI/180,u=Math.cos(a),v=Math.sin(a)
+parts.forEach((g,i)=>{
+let moving=i>=n
+g.style.display=i>=n*2||(moving&&t===0)?'none':''
+g.setAttribute('transform',moving?'matrix('+[u*u+c*v*v,u*v*(1-c),u*v*(1-c),v*v+c*u*u,0,0].join(' ')+')':'')
+g.lastChild.lastChild.setAttribute('opacity',(i%2?.12:0)+(moving?.48*Math.sin(t*Math.PI):0))
+})
+}
+function advance(){
+if(busy||stage===3)return
+busy=true
+let start=performance.now()
+function frame(now){
+let t=Math.min(1,(now-start)/(matchMedia('(prefers-reduced-motion:reduce)').matches?1:1150))
+draw(stage,t*t*(3-2*t))
+if(t<1)return requestAnimationFrame(frame)
+stage++;busy=false;draw(stage,0)
+$('h1').textContent=['一紙迎春','一剪納福','二剪迎祥','三陽開泰'][stage]
+$('h1').animate([{opacity:0,transform:'translateY(6px)'},{opacity:1}],{duration:550})
+
+render()
+}requestAnimationFrame(frame)}
+const colors=[['#f34a35','#c83227','#921609'],['#be3458','#8b2332','#560c25'],['#e4bc6d','#b48838','#825319']]
+const motifs=['flower','cloud','coin'],names=[['朱砂紅','胭脂紅','鎏金色'],['梅花','雲紋','銅錢'],['平安','財運','幸福']],wishes=['歲歲平安，萬事順遂','財源廣進，福滿人間','喜樂常伴，幸福洋溢']
+let picks=[0,0,0]
+function apply(view=picks){
+ const pal=colors[view[0]]
+ document.documentElement.style.setProperty('--ink',pal[1])
+ document.querySelectorAll('#red stop').forEach((el,i)=>el.setAttribute('stop-color',pal[i]))
+ for(const id of ['#big','#small'])$(id).setAttribute('href','#'+motifs[view[1]])
+}
+function render(){
+ apply()
+ const box=$('#options')
+ box.innerHTML=''
+ if(stage===3){
+ $('#ask').textContent=wishes[picks[2]]
+ box.innerHTML='<button class="action" id="again">重新製作</button><button class="action save" id="save">下載 JPG</button>'
+ $('#again').onclick=()=>{stage=0;picks=[0,0,0];$('h1').textContent='一紙迎春';draw(0,0);render()}
+ $('#save').onclick=save
+ return
+ }
+ $('#ask').innerHTML='<small>0'+(stage+1)+' / 03</small>'+['選一張喜歡的紙','選一款剪紙花紋','選一份新年祝福'][stage]
+ const step=stage
+ if(step===2)$('#ask').innerHTML='<small>03 / 03</small><span id="wishPreview">選一份新年祝福</span>'
+ let active=null
+ function preview(i){
+  if(busy||stage!==step)return
+  active=i
+  if(step===2){
+   $('#wishPreview').textContent=i===null?'選一份新年祝福':wishes[i]
+   return
+  }
+  const view=picks.slice()
+  if(i!==null)view[step]=i
+  apply(view)
+ }
+ names[stage].forEach((name,i)=>{
+ let btn=document.createElement('button'),[a,b,c]=colors[i]
+ btn.innerHTML=stage===0?'<span class="swatch" style="--a:'+a+';--b:'+b+';--c:'+c+'"></span>'+name:stage===1?'<svg viewBox="-42 -42 84 84"><circle r="41" fill="var(--ink)"/><use href="#'+motifs[i]+'" fill="#fff6e4"/></svg>'+name:'<span class="strip">'+name+'</span>'
+ btn.onpointerenter=e=>{if(e.pointerType!=='touch')preview(i)}
+ btn.onpointerleave=btn.onblur=()=>{if(active===i)preview(null)}
+ btn.onfocus=()=>{if(btn.matches(':focus-visible'))preview(i)}
+ btn.onclick=()=>{if(busy||step!==stage)return;preview(null);picks[stage]=i;apply();for(let el of box.children)el.disabled=true;btn.className='picked';advance()}
+ box.append(btn)
+ })
+}
+async function save(){
+ const ink=colors[picks[0]][1]
+ const svg='<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1800" viewBox="0 0 800 1000">'+new XMLSerializer().serializeToString($('#art defs'))+
+ new XMLSerializer().serializeToString($('#ornaments'))+
+ '<rect width="800" height="1000" fill="#faf2e2"/><rect x="22" y="22" width="756" height="956" fill="none" stroke="#bf9c60"/>'+
+ `<rect x="16" y="16" width="768" height="968" fill="none" stroke="#bf9c60" stroke-opacity=".55"/>
+ <g color="#ae7e3e">
+ <use href="#edge" transform="translate(22 22) scale(1.18)"/>
+ <use href="#edge" transform="translate(778 22) scale(-1.18 1.18)"/>
+ <use href="#edge" transform="translate(22 978) scale(1.18 -1.18)"/>
+ <use href="#edge" transform="translate(778 978) scale(-1.18)"/>
+ <use href="#gilt" transform="translate(92 101) scale(1.05)"/>
+ <use href="#gilt" transform="translate(708 101) scale(-1.05 1.05)"/>
+ </g>`+
+ '<g transform="translate(400 497)"><circle r="322" stroke="#b48d56" fill="none"/><circle r="329" stroke="#b48d56" stroke-dasharray="1 7" fill="none"/><use href="#sheet" transform="scale(1.05)"/></g><g fill="'+ink+'" text-anchor="middle" font-family="Songti TC,serif"><text x="400" y="72" font-size="21" letter-spacing="6">2027 · 丁未羊年</text><text x="400" y="144" font-family="Xingkai TC,STXingkai,BiauKai,serif" font-size="64" font-weight="bold" letter-spacing="12">三陽開泰</text><text x="400" y="904" font-size="36" letter-spacing="4">'+wishes[picks[2]]+'</text></g></svg>'
+ const button=$('#save')
+ const filename='紙上迎春_'+picks.map((n,i)=>names[i][n]).join('_')+'.jpg'
+ button.disabled=true
+ button.textContent='製作中…'
+ try{
+  const image=new Image()
+  await new Promise((resolve,reject)=>{
+   image.onload=resolve
+   image.onerror=reject
+   image.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)
+  })
+  const canvas=document.createElement('canvas')
+  canvas.width=1440
+  canvas.height=1800
+  const ctx=canvas.getContext('2d')
+  ctx.fillStyle='#faf2e2'
+  ctx.fillRect(0,0,1440,1800)
+  ctx.drawImage(image,0,0,1440,1800)
+  const jpg=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',0.96))
+  if(!jpg||jpg.type!=='image/jpeg')throw new Error('JPEG encoding failed')
+  const url=URL.createObjectURL(jpg)
+  const a=document.createElement('a')
+  a.download=filename
+  a.href=url
+  document.body.append(a)
+  a.click()
+  a.remove()
+  setTimeout(()=>URL.revokeObjectURL(url),60000)
+ }catch(err){
+  console.error(err)
+  alert('賀卡轉成 JPG 時發生問題，請用 Chrome 或 Safari 開啟網頁再試一次。')
+ }finally{
+  button.disabled=false
+  button.textContent='下載 JPG'
+ }
+}
+draw(0,0);render()
+</script></html>
